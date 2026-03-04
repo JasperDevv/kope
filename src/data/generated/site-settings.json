@@ -1,0 +1,36 @@
+{
+  "_id": "siteSettings.default",
+  "_type": "siteSettings",
+  "siteTitle": "KOPE",
+  "siteUrl": "https://www.kope.ai",
+  "defaultSeoTitle": "KOPE | Your platform for Offsite construction",
+  "defaultSeoDescription": "KOPE is the software platform for offsite construction, integrating products, workflows, and delivery across the project lifecycle.",
+  "socialImage": "/webflow/images/home-hero.png",
+  "contactEmail": "hello@kope.ai",
+  "footerLinks": [
+    {
+      "title": "Our Company",
+      "href": "/about/our-company"
+    },
+    {
+      "title": "Careers",
+      "href": "/about/careers"
+    },
+    {
+      "title": "Investors & Partners",
+      "href": "/about/investors-partners"
+    },
+    {
+      "title": "Blog",
+      "href": "/blog"
+    },
+    {
+      "title": "Case Studies",
+      "href": "/case-studies"
+    },
+    {
+      "title": "Privacy Policy",
+      "href": "/legal/privacy-policy"
+    }
+  ]
+}

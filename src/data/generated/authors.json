@@ -1,0 +1,137 @@
+[
+  {
+    "_id": "author.sam-cummings",
+    "_type": "author",
+    "slug": "sam-cummings",
+    "name": "Sam Cummings",
+    "role": "Author",
+    "bio": null,
+    "imageUrl": null
+  },
+  {
+    "_id": "author.mark-thorley",
+    "_type": "author",
+    "slug": "mark-thorley",
+    "name": "Mark Thorley",
+    "role": "Author",
+    "bio": null,
+    "imageUrl": null
+  },
+  {
+    "_id": "author.kope-team",
+    "_type": "author",
+    "slug": "kope-team",
+    "name": "KOPE Team",
+    "role": "Editorial",
+    "bio": null,
+    "imageUrl": null
+  },
+  {
+    "_id": "author.david-flynn",
+    "_type": "author",
+    "slug": "david-flynn",
+    "name": "David Flynn",
+    "role": "Author",
+    "bio": null,
+    "imageUrl": null
+  },
+  {
+    "_id": "author.charlotte-garrett",
+    "_type": "author",
+    "slug": "charlotte-garrett",
+    "name": "Charlotte Garrett",
+    "role": "Author",
+    "bio": null,
+    "imageUrl": null
+  },
+  {
+    "_id": "author.rachel-gimbert",
+    "_type": "author",
+    "slug": "rachel-gimbert",
+    "name": "Rachel Gimbert",
+    "role": "Author",
+    "bio": null,
+    "imageUrl": null
+  },
+  {
+    "_id": "author.ashwin-abraham-mukkaranath",
+    "_type": "author",
+    "slug": "ashwin-abraham-mukkaranath",
+    "name": "Ashwin Abraham Mukkaranath",
+    "role": "Author",
+    "bio": null,
+    "imageUrl": null
+  },
+  {
+    "_id": "author.ola-barecka",
+    "_type": "author",
+    "slug": "ola-barecka",
+    "name": "Ola Barecka",
+    "role": "Author",
+    "bio": null,
+    "imageUrl": null
+  },
+  {
+    "_id": "author.radu-gidei",
+    "_type": "author",
+    "slug": "radu-gidei",
+    "name": "Radu Gidei",
+    "role": "Author",
+    "bio": null,
+    "imageUrl": null
+  },
+  {
+    "_id": "author.oliver-green",
+    "_type": "author",
+    "slug": "oliver-green",
+    "name": "Oliver Green",
+    "role": "Author",
+    "bio": null,
+    "imageUrl": null
+  },
+  {
+    "_id": "author.ben-robinson",
+    "_type": "author",
+    "slug": "ben-robinson",
+    "name": "Ben Robinson",
+    "role": "Author",
+    "bio": null,
+    "imageUrl": null
+  },
+  {
+    "_id": "author.hadley-davies",
+    "_type": "author",
+    "slug": "hadley-davies",
+    "name": "Hadley Davies",
+    "role": "Author",
+    "bio": null,
+    "imageUrl": null
+  },
+  {
+    "_id": "author.tamas-szabo",
+    "_type": "author",
+    "slug": "tamas-szabo",
+    "name": "Tamas Szabo",
+    "role": "Author",
+    "bio": null,
+    "imageUrl": null
+  },
+  {
+    "_id": "author.simon-thompson",
+    "_type": "author",
+    "slug": "simon-thompson",
+    "name": "Simon Thompson",
+    "role": "Author",
+    "bio": null,
+    "imageUrl": null
+  },
+  {
+    "_id": "author.martin-stacey",
+    "_type": "author",
+    "slug": "martin-stacey",
+    "name": "Martin Stacey",
+    "role": "Author",
+    "bio": null,
+    "imageUrl": null
+  }
+]
